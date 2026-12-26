@@ -1,0 +1,99 @@
+:root {
+  --bg:#090f19;
+  --panel:#111c2a;
+  --line:#223246;
+  --text:#edf3fc;
+  --muted:#a8b7ca;
+  --blue:#72adff;
+  --bright:#2864ed;
+}
+body {
+  font-family:"Segoe UI",Inter,Arial,sans-serif;
+  background:radial-gradient(ellipse at 80% 4%,#142746 0,transparent 28%),var(--bg);
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{width:min(1160px,calc(100% - 64px))}
+.nav{background:rgba(9,15,25,.94);border-color:var(--line)}
+.nav-inner{min-height:74px;gap:22px}
+.brand{display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+.brand .brand-mark{
+  display:grid;place-items:center;width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(145deg,#3478fa,#204bc4);color:white;font-size:14px;letter-spacing:-1px;
+}
+.brand .brand-name{color:var(--text);font-size:15px;font-weight:650;letter-spacing:-.25px}
+nav{gap:clamp(12px,1.7vw,24px)}
+nav a{position:relative;font-size:13px;font-weight:600}
+nav a.current:after{content:"";position:absolute;bottom:-9px;left:0;right:0;height:2px;border-radius:2px;background:var(--blue)}
+.hero{min-height:520px;gap:64px;padding:62px 0 72px;isolation:isolate}
+.hero:before{
+  content:"";position:absolute;z-index:-1;right:0;top:12%;width:46%;height:75%;
+  background-image:linear-gradient(#36558138 1px,transparent 1px),linear-gradient(90deg,#36558138 1px,transparent 1px);
+  background-size:30px 30px;mask-image:radial-gradient(ellipse,#000,transparent 72%);pointer-events:none;
+}
+.eyebrow{display:inline-flex;padding:6px 11px;border:1px solid #29405b;border-radius:30px;background:#112034;letter-spacing:1.25px;font-size:10px;color:#b8cce5}
+.eyebrow i{width:7px;height:7px;box-shadow:0 0 8px #41c99366}
+h1{font-size:clamp(48px,6vw,78px);font-weight:800;letter-spacing:-3.8px;line-height:1.01;margin:0 0 15px;background:none;color:#72adff}
+.intro h2{font-weight:550;font-size:clamp(21px,2.3vw,29px);color:#dbe7f7;max-width:540px}
+.actions{margin-top:24px}.button{border-radius:9px;padding:11px 18px;transition:background .18s,transform .18s}
+.button:hover{transform:translateY(-2px)}
+.secondary{background:#192637;border:1px solid #30445e}
+.social{margin-top:20px;gap:8px}.social a{background:#101b29;border-color:#2a3c52}
+.portrait{width:min(370px,88%);padding:7px;background:linear-gradient(145deg,#78b2ff,#1d3457 50%,#3a7af2);box-shadow:0 0 0 9px #1e36534d,0 16px 65px #0006}
+.portrait-inner{border:3px solid #101b2a}
+.down{color:#6f91bf;bottom:12px}
+.section{padding:62px 0;border-top:1px solid #1b293b;scroll-margin-top:0}
+.heading{text-align:left;font-size:clamp(29px,3.3vw,39px);letter-spacing:-1.5px;color:var(--text);margin:0 0 26px}
+.heading:before{display:block;margin-bottom:7px;font-size:10px;line-height:1.5;letter-spacing:2px;color:var(--blue);font-weight:700}
+#about .heading:before{content:"01 / PROFILE"}
+#experience .heading:before{content:"02 / CAREER"}
+#projects .heading:before{content:"03 / SELECTED WORK"}
+#skills .heading:before{content:"04 / CAPABILITIES"}
+#soft-skills .heading:before{content:"05 / PEOPLE SKILLS"}
+#education .heading:before{content:"06 / ACADEMIC BACKGROUND"}
+#courses .heading:before{content:"07 / CONTINUOUS LEARNING"}
+#contact .heading:before{content:"08 / GET IN TOUCH"}
+.heading:after{margin:12px 0 0;width:40px;height:3px}
+.lead{text-align:left;max-width:900px;margin:0 0 25px;font-size:16px;line-height:1.8}
+.card{background:linear-gradient(145deg,#142030,var(--panel));border-color:var(--line);border-radius:14px}
+.four,.skill-grid,.project-grid{gap:16px}
+.feature,.skill,.job{padding:22px}
+.feature .symbol{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:#1b3150;font-size:22px;margin-bottom:13px}
+.feature h3{margin:0 0 8px}.feature p,.job p,.project p{line-height:1.65}
+.timeline{max-width:none;gap:13px}
+.job{border-left:3px solid #386dc4}
+.jobtop h3{font-size:20px;letter-spacing:-.4px}
+time{background:#19283c;color:#bbcee7;border:1px solid #2a3a51;border-radius:20px;padding:3px 10px;font-size:12px}
+.job strong{font-size:15px}
+.duties{line-height:1.65;margin-top:10px}
+.duties li{margin:5px 0}
+.more-duties{margin:10px 0 0}
+.more-duties summary{cursor:pointer;color:var(--blue);font-size:14px;font-weight:600;width:fit-content}
+.filters{justify-content:flex-start;margin:0 0 18px}
+.filters button{border:1px solid var(--line);border-radius:20px;padding:6px 13px}
+.filters button.active{border-color:var(--bright)}
+.project{max-width:none;transition:transform .2s,border-color .2s}
+.project:hover{transform:translateY(-3px);border-color:#365984}
+.project-body{padding:21px}.project-body h3{font-size:21px;letter-spacing:-.5px}
+.tags span,.course-list span{background:#1b2b40;border-color:#2b405a;color:#b4d3ff}
+.skill h3{font-size:18px}
+.soft-card{max-width:none}
+.soft-grid span{background:#1a293c;border-color:#2b3c53}
+.contact{max-width:none;padding:24px}
+footer{margin-top:0;background:#0a121e}
+@media(max-width:950px){
+  .wrap{width:min(100% - 40px,760px)}
+  .nav-inner{min-height:68px}
+  .hero{gap:24px;min-height:440px}
+}
+@media(max-width:760px){
+  .wrap{width:calc(100% - 32px)}
+  .hero{min-height:0;padding:32px 0 48px;gap:25px}
+  .portrait{width:min(220px,65%)}
+  h1{font-size:clamp(44px,11vw,64px);letter-spacing:-2.5px}
+  .section{padding:37px 0}
+  .heading{margin-bottom:21px}
+  .feature,.skill,.job,.project-body{padding:18px}
+  .jobtop{gap:7px}
+  .brand .brand-name{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.button,.project{transition:none}}
